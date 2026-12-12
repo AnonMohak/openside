@@ -45,7 +45,7 @@ import {
 } from "@/hooks/useRecording";
 import { useScreenRecordings } from "@/hooks/useScreenRecordings";
 import { useGetMe } from "@/hooks/useUserQuery";
-import { useEntitlements } from "@/hooks/useEntitlements";
+import { useEntitlements } from "@/hooks/useUsage";
 import type { DownloadFormat, FinalOutput } from "@/types/outputTypes";
 import type {
   ParticipantRecording,
