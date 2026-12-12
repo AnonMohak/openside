@@ -47,12 +47,10 @@ export async function getStudioPreviewController(
 		}
 		res.set("Cache-Control", "private, no-store");
 		if (!(await getEntitlements(user.id)).studioPreview) {
-			res
-				.status(403)
-				.json({
-					success: false,
-					message: "Studio previews require Pro or Self-host",
-				});
+			res.status(403).json({
+				success: false,
+				message: "Studio previews require Pro or Self-host",
+			});
 			return;
 		}
 		if (!partId) {
